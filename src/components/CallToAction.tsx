@@ -1,4 +1,5 @@
 import React from 'react';
+import { Check } from 'lucide-react';
 
 const CallToAction = () => {
     return (
@@ -13,8 +14,8 @@ const CallToAction = () => {
                         Start for Free
                     </button>
                     <div className="flex items-center gap-6 text-xs text-text-secondary">
-                        <span className="flex items-center gap-1"><span className="material-symbols-outlined text-sm">check</span> No credit card required</span>
-                        <span className="flex items-center gap-1"><span className="material-symbols-outlined text-sm">check</span> 14-day Pro trial</span>
+                        <span className="flex items-center gap-1"><Check className="size-3" /> No credit card required</span>
+                        <span className="flex items-center gap-1"><Check className="size-3" /> 14-day Pro trial</span>
                     </div>
                 </div>
             </div>

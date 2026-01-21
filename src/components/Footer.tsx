@@ -1,4 +1,5 @@
 import React from 'react';
+import { Droplets } from 'lucide-react';
 
 const Footer = () => {
     return (
@@ -8,7 +9,7 @@ const Footer = () => {
                     <div className="col-span-2">
                         <div className="flex items-center gap-2 mb-6">
                             <div className="size-5 text-white flex items-center justify-center">
-                                <span className="material-symbols-outlined text-lg">deployed_code</span>
+                                <Droplets className="size-4" />
                             </div>
                             <span className="text-base font-bold tracking-tight text-white">PrePNGit</span>
                         </div>

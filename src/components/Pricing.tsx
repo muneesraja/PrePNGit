@@ -1,4 +1,5 @@
 import React from 'react';
+import { Check } from 'lucide-react';
 
 const Pricing = () => {
     return (
@@ -24,7 +25,7 @@ const Pricing = () => {
                         <ul className="space-y-4 mb-8 flex-1">
                             {['10GB Storage', 'Basic Tagging', '1 Team Member', 'Community Support'].map((feature) => (
                                 <li key={feature} className="flex items-center gap-3 text-sm text-text-secondary">
-                                    <span className="material-symbols-outlined text-white text-base">check</span>
+                                    <Check className="text-white size-4" />
                                     {feature}
                                 </li>
                             ))}
@@ -49,7 +50,7 @@ const Pricing = () => {
                         <ul className="space-y-4 mb-8 flex-1">
                             {['1TB Storage', 'AI Auto-Tagging', '5 Team Members', 'Priority Support', 'API Access'].map((feature) => (
                                 <li key={feature} className="flex items-center gap-3 text-sm text-text-secondary">
-                                    <span className="material-symbols-outlined text-orange-500 text-base">check</span>
+                                    <Check className="text-orange-500 size-4" />
                                     {feature}
                                 </li>
                             ))}
@@ -70,7 +71,7 @@ const Pricing = () => {
                         <ul className="space-y-4 mb-8 flex-1">
                             {['Unlimited Storage', 'Custom AI Models', 'Unlimited Seats', 'Dedicated Account Manager', 'SSO & Audit Logs'].map((feature) => (
                                 <li key={feature} className="flex items-center gap-3 text-sm text-text-secondary">
-                                    <span className="material-symbols-outlined text-white text-base">check</span>
+                                    <Check className="text-white size-4" />
                                     {feature}
                                 </li>
                             ))}

@@ -1,4 +1,5 @@
 import React from 'react';
+import { ArrowRight, Download } from 'lucide-react';
 
 const Hero = () => {
     return (
@@ -9,7 +10,7 @@ const Hero = () => {
                     <span className="text-white">New Release</span>
                     <span className="w-px h-3 bg-border"></span>
                     <span>Version 2.0 Available</span>
-                    <span className="material-symbols-outlined text-sm ml-1">arrow_forward</span>
+                    <ArrowRight className="size-4 ml-1" />
                 </div>
                 <h1 className="text-5xl md:text-7xl font-bold tracking-tight leading-[1.1] mb-6 gradient-text pb-2">
                     Start Every Creative<br />
@@ -20,7 +21,7 @@ const Hero = () => {
                 </p>
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                     <button className="h-12 px-8 rounded-md bg-white hover:bg-gray-200 text-black font-medium text-base transition-colors flex items-center justify-center gap-2 min-w-[160px]">
-                        <span className="material-symbols-outlined text-[20px]">download</span>
+                        <Download className="size-5" />
                         <span>Download App</span>
                     </button>
                     <button className="h-12 px-8 rounded-md bg-black hover:bg-surface border border-border text-white font-medium text-base transition-colors flex items-center justify-center gap-2 min-w-[160px]">
