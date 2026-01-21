@@ -1,0 +1,32 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar';
+import Hero from '../components/Hero';
+import Features from '../components/Features';
+import CallToAction from '../components/CallToAction';
+import Footer from '../components/Footer';
+import Pricing from '../components/Pricing';
+import Contact from '../components/Contact';
+import { getImage } from "astro:assets";
+import img1Src from '../assets/indexing.png';
+import img2Src from '../assets/dragdrop.png';
+import img3Src from '../assets/aitagging.png';
+
+const img1 = await getImage({ src: img1Src, width: 1280, height: 720, format: 'webp' });
+const img2 = await getImage({ src: img2Src, width: 1280, height: 720, format: 'webp' });
+const img3 = await getImage({ src: img3Src, width: 1280, height: 720, format: 'webp' });
+---
+
+<Layout title="PrePNGit - Production Grade Workflow">
+	<Navbar client:load />
+	<main class="relative z-10 flex-grow flex flex-col">
+		<Hero />
+        <div id="features">
+		    <Features image1={img1.src} image2={img2.src} image3={img3.src} />
+        </div>
+        <Pricing />
+		<CallToAction />
+        <Contact />
+	</main>
+	<Footer />
+</Layout>
