@@ -1,8 +1,19 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { ArrowRight, Download } from 'lucide-react';
+import { motion, useScroll, useTransform } from 'framer-motion';
 
 const Hero = ({ screenshots }: { screenshots: string[] }) => {
     const [currentImage, setCurrentImage] = useState(0);
+    const containerRef = useRef<HTMLElement>(null);
+    
+    // Parallax Effect
+    const { scrollYProgress } = useScroll({
+        target: containerRef,
+        offset: ["start start", "end start"]
+    });
+    
+    const yText = useTransform(scrollYProgress, [0, 1], [0, 200]);
+    const yCarousel = useTransform(scrollYProgress, [0, 1], [0, -100]);
 
     useEffect(() => {
         if (!screenshots || screenshots.length === 0) return;
@@ -16,9 +27,9 @@ const Hero = ({ screenshots }: { screenshots: string[] }) => {
     const imagesToDisplay = screenshots && screenshots.length > 0 ? screenshots : [];
 
     return (
-        <section id="hero" className="flex flex-col items-center justify-center pt-32 pb-24 px-4 md:px-8 relative bg-background overflow-hidden">
+        <section ref={containerRef} id="hero" className="flex flex-col items-center justify-center pt-32 pb-24 px-4 md:px-8 relative bg-background overflow-hidden min-h-[120vh]">
             <div className="absolute inset-0 checked-bg pointer-events-none [mask-image:radial-gradient(ellipse_60%_50%_at_50%_50%,#000_70%,transparent_100%)]"></div>
-            <div className="max-w-5xl w-full mx-auto relative z-10 text-center">
+            <motion.div style={{ y: yText }} className="max-w-5xl w-full mx-auto relative z-10 text-center">
                 <div className="inline-flex items-center gap-2 px-3 py-1 mb-8 rounded-full bg-surface border border-border text-text-secondary text-xs font-medium hover:border-white/20 transition-colors cursor-default">
                     <span className="text-white">New Release</span>
                     <span className="w-px h-3 bg-border"></span>
@@ -43,7 +54,7 @@ const Hero = ({ screenshots }: { screenshots: string[] }) => {
                 </div>
 
                 {/* Hero Carousel */}
-                <div className="relative w-full max-w-4xl mx-auto aspect-video rounded-xl border border-white/10 shadow-2xl shadow-indigo-500/10 overflow-hidden bg-black/50 group">
+                <motion.div style={{ y: yCarousel }} className="relative w-full max-w-4xl mx-auto aspect-video rounded-xl border border-white/10 shadow-2xl shadow-indigo-500/10 overflow-hidden bg-black/50 group">
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent z-10 pointer-events-none"></div>
                     
                     {imagesToDisplay.map((src, index) => (
@@ -74,8 +85,8 @@ const Hero = ({ screenshots }: { screenshots: string[] }) => {
                             />
                         ))}
                     </div>
-                </div>
-            </div>
+                </motion.div>
+            </motion.div>
         </section>
     );
 };

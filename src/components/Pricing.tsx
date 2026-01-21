@@ -1,5 +1,6 @@
 import React from 'react';
 import { Check } from 'lucide-react';
+import { motion } from 'framer-motion';
 
 const Pricing = () => {
     return (
@@ -14,7 +15,13 @@ const Pricing = () => {
                 </div>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                     {/* Free Plan */}
-                    <div className="glass-card rounded-2xl p-8 flex flex-col hover:border-white/20 transition-colors">
+                    <motion.div 
+                        initial={{ opacity: 0, y: 30 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true, margin: "-50px" }}
+                        transition={{ duration: 0.5, delay: 0 }}
+                        className="glass-card rounded-2xl p-8 flex flex-col hover:border-white/20 transition-colors"
+                    >
                         <div className="mb-6">
                             <h3 className="text-xl font-bold text-white mb-2">Starter</h3>
                             <div className="flex items-baseline gap-1">
@@ -33,10 +40,16 @@ const Pricing = () => {
                         <button className="w-full py-3 rounded-lg bg-white/5 hover:bg-white/10 border border-white/10 text-white font-medium transition-colors">
                             Get Started
                         </button>
-                    </div>
+                    </motion.div>
 
                     {/* Pro Plan */}
-                    <div className="glass-card rounded-2xl p-8 flex flex-col relative border-red-500/50 hover:border-red-500 transition-colors shadow-[0_0_30px_rgba(220,38,38,0.1)]">
+                    <motion.div 
+                        initial={{ opacity: 0, y: 30 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true, margin: "-50px" }}
+                        transition={{ duration: 0.5, delay: 0.2 }}
+                        className="glass-card rounded-2xl p-8 flex flex-col relative border-red-500/50 hover:border-red-500 transition-colors shadow-[0_0_30px_rgba(220,38,38,0.1)]"
+                    >
                          <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-gradient-to-r from-red-500 to-red-600 text-white text-xs font-bold px-3 py-1 rounded-full">
                             MOST POPULAR
                         </div>
@@ -58,10 +71,16 @@ const Pricing = () => {
                         <button className="w-full py-3 rounded-lg bg-gradient-to-r from-red-500 to-red-600 hover:from-red-400 hover:to-red-500 text-white font-bold transition-all shadow-lg shadow-red-900/20">
                             Start Free Trial
                         </button>
-                    </div>
+                    </motion.div>
 
                     {/* Enterprise Plan */}
-                    <div className="glass-card rounded-2xl p-8 flex flex-col hover:border-white/20 transition-colors">
+                    <motion.div 
+                        initial={{ opacity: 0, y: 30 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true, margin: "-50px" }}
+                        transition={{ duration: 0.5, delay: 0.4 }}
+                        className="glass-card rounded-2xl p-8 flex flex-col hover:border-white/20 transition-colors"
+                    >
                         <div className="mb-6">
                             <h3 className="text-xl font-bold text-white mb-2">Enterprise</h3>
                             <div className="flex items-baseline gap-1">
@@ -79,7 +98,7 @@ const Pricing = () => {
                         <button className="w-full py-3 rounded-lg bg-white/5 hover:bg-white/10 border border-white/10 text-white font-medium transition-colors">
                             Contact Sales
                         </button>
-                    </div>
+                    </motion.div>
                 </div>
             </div>
         </section>
