@@ -1,9 +1,0 @@
-name = "prepngit"
-pages_build_output_dir = "./dist"
-
-[build]
-command = "bun run build"
-watch_dir = "/src"
-
-# Use the latest compatibility date
-compatibility_date = "2024-04-03"
