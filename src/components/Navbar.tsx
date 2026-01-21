@@ -18,7 +18,7 @@ const Navbar = () => {
                 </div>
                 <div className="flex items-center gap-4">
                     {/* Signed In button removed as requested */}
-                    <button className="bg-white/10 hover:bg-white/20 text-white text-sm font-bold px-5 py-2 rounded-full border border-white/10 transition-all flex items-center gap-2 cursor-pointer">
+                    <button aria-label="Get App" className="bg-white/10 hover:bg-white/20 text-white text-sm font-bold px-5 py-2 rounded-full border border-white/10 transition-all flex items-center gap-2 cursor-pointer">
                         <Download className="size-4" />
                         <span className="hidden sm:inline">Get App</span>
                     </button>
