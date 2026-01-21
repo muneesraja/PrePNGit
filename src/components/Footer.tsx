@@ -14,7 +14,7 @@ const Footer = () => {
                             <span className="text-base font-bold tracking-tight text-white">PrePNGit</span>
                         </div>
                         <p className="text-sm text-text-secondary max-w-xs">
-                            The standard for creative asset management. Built for speed, designed for scale.
+                            The cross-platform asset manager. Mac, Windows, and Linux support out of the box.
                         </p>
                     </div>
                     <div>

@@ -3,30 +3,44 @@ import Layout from '../layouts/Layout.astro';
 import Navbar from '../components/Navbar';
 import Hero from '../components/Hero';
 import Features from '../components/Features';
-import CallToAction from '../components/CallToAction';
-import Footer from '../components/Footer';
 import Pricing from '../components/Pricing';
+import CallToAction from '../components/CallToAction';
 import Contact from '../components/Contact';
-import { getImage } from "astro:assets";
-import img1Src from '../assets/indexing.png';
-import img2Src from '../assets/dragdrop.png';
-import img3Src from '../assets/aitagging.png';
+import Footer from '../components/Footer';
+import '../styles/global.css';
 
-const img1 = await getImage({ src: img1Src, width: 1280, height: 720, format: 'webp' });
-const img2 = await getImage({ src: img2Src, width: 1280, height: 720, format: 'webp' });
-const img3 = await getImage({ src: img3Src, width: 1280, height: 720, format: 'webp' });
+// Import local images from assets
+import projectSetupRef from '../assets/project_setup.jpeg';
+import snapCutRef from '../assets/snap_cut.jpeg';
+import gatherAssetsRef from '../assets/gather_assets.jpeg';
+
+import { getImage } from 'astro:assets';
+
+// Optimize images to WebP
+const projectSetup = await getImage({ src: projectSetupRef, format: 'webp' });
+const snapCut = await getImage({ src: snapCutRef, format: 'webp' });
+const gatherAssets = await getImage({ src: gatherAssetsRef, format: 'webp' });
+
+const screenshots = [projectSetup.src, snapCut.src, gatherAssets.src];
 ---
 
-<Layout title="PrePNGit - Production Grade Workflow">
+<Layout title="PrePNGit - The Liquid Asset Manager" description="Stop Setting Up. Start Creating. The fastest way to start new projects on Mac, Windows, and Linux.">
 	<Navbar client:load />
-	<main class="relative z-10 flex-grow flex flex-col">
-		<Hero />
-        <div id="features">
-		    <Features image1={img1.src} image2={img2.src} image3={img3.src} />
-        </div>
-        <Pricing />
-		<CallToAction />
-        <Contact />
+	<main>
+		<Hero client:load screenshots={screenshots} />
+		<div id="features">
+			<Features 
+				client:visible 
+				image1={projectSetup.src}
+				image2={snapCut.src}
+				image3={gatherAssets.src}
+			/>
+		</div>
+		<Pricing client:visible />
+		<div id="contact">
+			<Contact client:visible />
+		</div>
+		<CallToAction client:visible />
 	</main>
 	<Footer />
 </Layout>

@@ -10,9 +10,11 @@ const CallToAction = () => {
                     Join thousands of developers and designers who have switched to the high-performance workflow.
                 </p>
                 <div className="flex flex-col items-center gap-6">
-                    <button className="h-12 px-10 rounded-md bg-white hover:bg-gray-200 text-black font-semibold text-base transition-colors shadow-[0_0_20px_rgba(255,255,255,0.1)]">
-                        Start for Free
-                    </button>
+                    <div className="flex flex-col w-full max-w-sm gap-4">
+                        <button className="molten-button w-full h-14 rounded-xl text-white font-bold text-lg tracking-wide flex items-center justify-center gap-3 shadow-2xl shadow-orange-900/50 cursor-pointer">
+                            <span>Download for Mac, Win & Linux</span>
+                        </button>
+                    </div>
                     <div className="flex items-center gap-6 text-xs text-text-secondary">
                         <span className="flex items-center gap-1"><Check className="size-3" /> No credit card required</span>
                         <span className="flex items-center gap-1"><Check className="size-3" /> 14-day Pro trial</span>
