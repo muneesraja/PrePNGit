@@ -4,7 +4,7 @@ import { Droplets, Download } from 'lucide-react';
 const Navbar = () => {
     return (
         <div className="fixed top-0 left-0 right-0 z-[100] px-4 md:px-8 py-4 pointer-events-none">
-            <nav className="max-w-7xl mx-auto glass-card rounded-full px-6 py-3 flex items-center justify-between pointer-events-auto transform-gpu will-change-[backdrop-filter]">
+            <nav className="max-w-7xl mx-auto glass-card rounded-full px-6 py-3 flex items-center justify-between pointer-events-auto">
                 <a href="#hero" className="flex items-center gap-3 hover:opacity-80 transition-opacity">
                     <div className="size-8 text-primary flex items-center justify-center bg-white/5 rounded-full border border-white/10">
                         <Droplets className="size-5" />

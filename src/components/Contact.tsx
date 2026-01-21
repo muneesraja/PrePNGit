@@ -20,7 +20,7 @@ const Contact = () => {
     return (
         <section id="contact" className="py-24 px-4 md:px-8 bg-background relative overflow-hidden">
              {/* Background Blobs */}
-             <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-orange-500/10 rounded-full blur-[100px] pointer-events-none animate-blob-2"></div>
+             <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-red-500/10 rounded-full blur-[100px] pointer-events-none animate-blob-2"></div>
              <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-red-500/10 rounded-full blur-[100px] pointer-events-none animate-blob-1"></div>
 
             <div className="max-w-6xl mx-auto relative z-10">

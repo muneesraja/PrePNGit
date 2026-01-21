@@ -11,7 +11,7 @@ const CallToAction = () => {
                 </p>
                 <div className="flex flex-col items-center gap-6">
                     <div className="flex flex-col w-full max-w-sm gap-4">
-                        <button className="molten-button w-full h-14 rounded-xl text-white font-bold text-lg tracking-wide flex items-center justify-center gap-3 shadow-2xl shadow-orange-900/50 cursor-pointer">
+                        <button className="molten-button w-full h-14 rounded-xl text-white font-bold text-lg tracking-wide flex items-center justify-center gap-3 shadow-2xl shadow-red-900/50 cursor-pointer">
                             <span>Download for Mac, Win & Linux</span>
                         </button>
                     </div>

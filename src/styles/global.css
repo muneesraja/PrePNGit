@@ -67,12 +67,11 @@ body {
 .animate-blob-2 { animation: float-delayed 25s infinite ease-in-out reverse; }
 
 .glass-card {
-  background: rgba(15, 15, 15, 0.7);
-  backdrop-filter: blur(20px) saturate(180%);
+  background: rgba(15, 15, 15, 0.6);
   -webkit-backdrop-filter: blur(20px) saturate(180%);
+  backdrop-filter: blur(20px) saturate(180%);
   border: 1px solid rgba(255, 255, 255, 0.1);
   box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
-  isolation: isolate;
 }
 
 .checked-bg {
@@ -86,13 +85,13 @@ body {
 }
 
 .molten-button {
-  background: linear-gradient(135deg, #ff4800 0%, #ff7b00 100%);
-  box-shadow: 0 0 20px rgba(255, 72, 0, 0.4), inset 0 2px 0 rgba(255, 255, 255, 0.2);
+  background: linear-gradient(135deg, #DC2626 0%, #EF4444 100%);
+  box-shadow: 0 0 20px rgba(220, 38, 38, 0.4), inset 0 2px 0 rgba(255, 255, 255, 0.2);
   transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .molten-button:hover {
-  box-shadow: 0 0 40px rgba(255, 72, 0, 0.6), inset 0 2px 0 rgba(255, 255, 255, 0.3);
+  box-shadow: 0 0 40px rgba(220, 38, 38, 0.6), inset 0 2px 0 rgba(255, 255, 255, 0.3);
   transform: translateY(-2px);
 }
 

@@ -36,8 +36,8 @@ const Pricing = () => {
                     </div>
 
                     {/* Pro Plan */}
-                    <div className="glass-card rounded-2xl p-8 flex flex-col relative border-orange-500/50 hover:border-orange-500 transition-colors shadow-[0_0_30px_rgba(255,72,0,0.1)]">
-                         <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-gradient-to-r from-orange-500 to-red-500 text-white text-xs font-bold px-3 py-1 rounded-full">
+                    <div className="glass-card rounded-2xl p-8 flex flex-col relative border-red-500/50 hover:border-red-500 transition-colors shadow-[0_0_30px_rgba(220,38,38,0.1)]">
+                         <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-gradient-to-r from-red-500 to-red-600 text-white text-xs font-bold px-3 py-1 rounded-full">
                             MOST POPULAR
                         </div>
                         <div className="mb-6">
@@ -50,12 +50,12 @@ const Pricing = () => {
                         <ul className="space-y-4 mb-8 flex-1">
                             {['1TB Storage', 'AI Auto-Tagging', '5 Team Members', 'Priority Support', 'API Access'].map((feature) => (
                                 <li key={feature} className="flex items-center gap-3 text-sm text-text-secondary">
-                                    <Check className="text-orange-500 size-4" />
+                                    <Check className="text-red-500 size-4" />
                                     {feature}
                                 </li>
                             ))}
                         </ul>
-                        <button className="w-full py-3 rounded-lg bg-gradient-to-r from-orange-500 to-red-600 hover:from-orange-400 hover:to-red-500 text-white font-bold transition-all shadow-lg shadow-orange-900/20">
+                        <button className="w-full py-3 rounded-lg bg-gradient-to-r from-red-500 to-red-600 hover:from-red-400 hover:to-red-500 text-white font-bold transition-all shadow-lg shadow-red-900/20">
                             Start Free Trial
                         </button>
                     </div>
